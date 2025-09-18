@@ -13,6 +13,7 @@ import {
 } from 'react-native-safe-area-context';
 
 import Login from './src/screens/Login.tsx';
+import HomePage from './src/screens/HomePage.tsx';
 
 
 function App() {
@@ -39,8 +40,8 @@ function AppContent() {
         paddingBottom: insets.bottom,
 
       }}>
-      {/* <Text>Hello</Text> */}
-      <Login />
+      {/* <Login /> */}
+      <HomePage />
     </View>
   );
 }
