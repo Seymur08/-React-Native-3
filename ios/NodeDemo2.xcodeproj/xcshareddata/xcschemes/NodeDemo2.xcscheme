@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-               BuildableName = "NodeDemo2.app"
-               BlueprintName = "NodeDemo2"
-               ReferencedContainer = "container:NodeDemo2.xcodeproj">
+               BuildableName = "NodeDemo3.app"
+               BlueprintName = "NodeDemo3"
+               ReferencedContainer = "container:NodeDemo3.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "NodeDemo2Tests.xctest"
-               BlueprintName = "NodeDemo2Tests"
-               ReferencedContainer = "container:NodeDemo2.xcodeproj">
+               BuildableName = "NodeDemo3Tests.xctest"
+               BlueprintName = "NodeDemo3Tests"
+               ReferencedContainer = "container:NodeDemo3.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "NodeDemo2.app"
-            BlueprintName = "NodeDemo2"
-            ReferencedContainer = "container:NodeDemo2.xcodeproj">
+            BuildableName = "NodeDemo3.app"
+            BlueprintName = "NodeDemo3"
+            ReferencedContainer = "container:NodeDemo3.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "NodeDemo2.app"
-            BlueprintName = "NodeDemo2"
-            ReferencedContainer = "container:NodeDemo2.xcodeproj">
+            BuildableName = "NodeDemo3.app"
+            BlueprintName = "NodeDemo3"
+            ReferencedContainer = "container:NodeDemo3.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

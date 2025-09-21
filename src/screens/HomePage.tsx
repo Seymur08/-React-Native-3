@@ -1,5 +1,8 @@
 import { ScrollView, StyleSheet, Text, View, Image, TouchableOpacity, FlatList } from 'react-native'
 import React from 'react'
+import List from '../components/HomePage/List.jsx'
+import Banner from '../components/HomePage/Banner.jsx'
+
 
 const HomePage = () => {
 
@@ -72,14 +75,16 @@ const HomePage = () => {
 
     return (
 
+
+
         <ScrollView style={{ flex: 1 }} showsVerticalScrollIndicator={true}>
+
+            <Banner />
             <ScrollView horizontal showsHorizontalScrollIndicator={true}>
                 {categories.map((item) => (
                     <TouchableOpacity
-                        key={item.id}
-                        style={{ padding: 10, width: 80, backgroundColor: '#224fe3', margin: 8, borderRadius: 10, alignItems: 'center' }}
-                    >
-                        <Text style={{ color: 'white' }}>{item.title}</Text>
+                        key={item.id} className='p-4 w-[90px] h-[auto] bg-blue-400 rounded-[10px]  m-2 flex items-center' >
+                        <Text className='text-white' >{item.title}</Text>
                     </TouchableOpacity>
                 ))}
             </ScrollView>
@@ -99,17 +104,9 @@ const HomePage = () => {
                 ))}
             </ScrollView> */}
 
-            <FlatList contentContainerStyle={{ padding: 10 }} horizontal data={products} renderItem={({ item }) => (
-                <View key={item.id} style={{ margin: 10, padding: 10, borderWidth: 1 }}>
-                    <Image
-                        source={{ uri: item.image }}
-                        style={{ width: 100, height: 100, marginBottom: 5 }}
-                    />
-                    <Text style={{ fontSize: 18, fontWeight: "bold" }}>{item.title}</Text>
-                    <Text>{item.category}</Text>
-                    <Text>${item.price}</Text>
-                </View>
-            )} />
+            <List data={products} title="Progucts" />
+            <List data={products} title="Blogs" />
+
         </ScrollView>
 
     )

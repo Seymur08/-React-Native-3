@@ -4,7 +4,7 @@
  *
  * @format
  */
-
+import "./global.css"
 import { NewAppScreen } from '@react-native/new-app-screen';
 import { StatusBar, StyleSheet, useColorScheme, View, Text } from 'react-native';
 import {
@@ -12,7 +12,6 @@ import {
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
 
-import Login from './src/screens/Login.tsx';
 import HomePage from './src/screens/HomePage.tsx';
 
 

@@ -1,4 +1,4 @@
-package com.nodedemo2
+package com.NodeDemo3
 
 import android.app.Application
 import com.facebook.react.PackageList
